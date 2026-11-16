@@ -115,6 +115,13 @@
   .shot img{width:100%;height:auto;display:block}
   .shot figcaption{padding:10px 12px;font-size:13px;color:var(--muted);text-align:center}
   @media(max-width:720px){.shots{gap:8px}.shot figcaption{font-size:12px;padding:8px 6px}}
+  .trybox{display:flex;gap:24px;align-items:center;margin-top:22px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);scroll-margin-top:76px}
+  .trybox img{width:180px;height:180px;flex-shrink:0;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .trybox .trytxt h3{font-size:17px;font-weight:800;margin:0 0 8px}
+  .trybox .trytxt p{font-size:13.5px;color:var(--muted);margin:0 0 8px;line-height:1.7}
+  .trybox .trytxt p:last-child{margin-bottom:0}
+  .trybox .trytxt b{color:var(--ink)}
+  @media(max-width:720px){.trybox{flex-direction:column;align-items:flex-start;gap:16px}.trybox img{width:170px;height:170px;align-self:center}}
   .log{list-style:none;display:flex;flex-direction:column;gap:12px}
   .log li{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--primary);
     border-radius:10px;padding:14px 16px;box-shadow:var(--shadow)}
@@ -262,6 +269,15 @@
           <img src="img/shot-3.jpg" alt="日程列表：按日期分组，冲突日程带警示标记" loading="lazy" decoding="async" width="630" height="1375">
           <figcaption>日程列表 · 冲突日程标 ⚠</figcaption>
         </figure>
+      </div>
+
+      <div class="trybox" id="try">
+        <img src="img/weschedule-experience-qr.png" alt="WeSchedule 体验版小程序二维码，扫码可在微信中打开体验版" width="400" height="400" loading="lazy" decoding="async">
+        <div class="trytxt">
+          <h3>扫码体验</h3>
+          <p>用微信扫描图中的二维码，可打开 <b>WeSchedule 体验版</b>，亲手走一遍"复制群消息 → 解析 → 确认保存 → 到点提醒"的完整流程。</p>
+          <p>体验版仅供体验成员使用，需在小程序后台添加后扫码；非正式上线版本。二维码有效期以图中标注为准，过期后本页会更新。</p>
+        </div>
       </div>
     </div>
   </section>
