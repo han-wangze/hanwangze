@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>WeSchedule · 韩王泽</title>
-<meta name="description" content="WeSchedule：微信小程序，复制群聊消息自动解析为日程，含冲突检测与预备提醒。已完成真机测试，体验版小范围试用、尚未正式发布。单校问卷（n=87）中 87.4% 表示愿意尝试；dev 评测集整条消息全对率 97.1%（66/68，离线回归）。" />
+<meta name="description" content="WeSchedule：微信小程序，复制群聊消息自动解析为日程，含冲突检测与预备提醒。已完成真机测试，已在微信发布。单校问卷（n=87）中 87.4% 表示愿意尝试；dev 评测集整条消息全对率 97.1%（66/68，离线回归）。" />
 <meta name="author" content="韩王泽" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="韩王泽 · 个人主页" />
 <meta property="og:locale" content="zh_CN" />
 <meta property="og:title" content="WeSchedule · 把群聊消息变成日程的微信小程序" />
-<meta property="og:description" content="复制群聊消息自动解析为日程，含冲突检测与预备提醒。体验版小范围试用，尚未正式发布。单校问卷（n=87）中 87.4% 表示愿意尝试；dev 集整条消息全对率 97.1%（离线回归），附实操 Demo 视频。" />
+<meta property="og:description" content="复制群聊消息自动解析为日程，含冲突检测与预备提醒。已在微信发布。单校问卷（n=87）中 87.4% 表示愿意尝试；dev 集整条消息全对率 97.1%（离线回归），附实操 Demo 视频。" />
 <meta property="og:url" content="https://han-wangze.github.io/hanwangze/weschedule.html" />
 <meta property="og:image" content="https://han-wangze.github.io/hanwangze/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="WeSchedule 项目详情 · 韩王泽" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="WeSchedule · 把群聊消息变成日程的微信小程序" />
-<meta name="twitter:description" content="复制群聊消息自动解析为日程，含冲突检测与预备提醒。体验版小范围试用，尚未正式发布。dev 评测集整条消息全对率 97.1%（66/68，离线回归）。" />
+<meta name="twitter:description" content="复制群聊消息自动解析为日程，含冲突检测与预备提醒。已在微信发布。dev 评测集整条消息全对率 97.1%（66/68，离线回归）。" />
 <meta name="twitter:image" content="https://han-wangze.github.io/hanwangze/og.png" />
 <style>
   :root{
@@ -116,12 +116,12 @@
   .shot figcaption{padding:10px 12px;font-size:13px;color:var(--muted);text-align:center}
   @media(max-width:720px){.shots{gap:8px}.shot figcaption{font-size:12px;padding:8px 6px}}
   .trybox{display:flex;gap:24px;align-items:center;margin-top:22px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);scroll-margin-top:76px}
-  .trybox img{width:180px;height:180px;flex-shrink:0;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .trybox img{width:180px;height:auto;flex-shrink:0;border:1px solid var(--line);border-radius:10px;background:#fff}
   .trybox .trytxt h3{font-size:17px;font-weight:800;margin:0 0 8px}
   .trybox .trytxt p{font-size:13.5px;color:var(--muted);margin:0 0 8px;line-height:1.7}
   .trybox .trytxt p:last-child{margin-bottom:0}
   .trybox .trytxt b{color:var(--ink)}
-  @media(max-width:720px){.trybox{flex-direction:column;align-items:flex-start;gap:16px}.trybox img{width:170px;height:170px;align-self:center}}
+  @media(max-width:720px){.trybox{flex-direction:column;align-items:flex-start;gap:16px}.trybox img{width:170px;height:auto;align-self:center}}
   .log{list-style:none;display:flex;flex-direction:column;gap:12px}
   .log li{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--primary);
     border-radius:10px;padding:14px 16px;box-shadow:var(--shadow)}
@@ -213,7 +213,7 @@
     <h1>WeSchedule</h1>
     <p class="sub">微信小程序：复制群聊消息后自动解析成日程，确认保存后通过微信订阅消息提醒。在此之上做了软/硬分级的<b>冲突检测</b>、截止日当天软提示与<b>预备提醒</b>；周负载、截止日堆积预警属于规划中功能。</p>
     <div class="badges">
-      <span class="badge"><b>体验版</b> 小范围试用 · 尚未正式发布</span>
+      <span class="badge"><b>已发布</b> 可扫码使用</span>
       <span class="badge"><b>微信小程序</b></span>
       <span class="badge"><b>云开发</b></span>
       <span class="badge"><b>DeepSeek</b></span>
@@ -272,11 +272,11 @@
       </div>
 
       <div class="trybox" id="try">
-        <img src="img/weschedule-experience-qr.png" alt="WeSchedule 体验版小程序二维码，扫码可在微信中打开体验版" width="400" height="400" loading="lazy" decoding="async">
+        <img src="img/weschedule-mp-code.png" alt="WeSchedule 小程序码，微信扫码打开" width="405" height="352" loading="lazy" decoding="async">
         <div class="trytxt">
-          <h3>扫码体验</h3>
-          <p>用微信扫描图中的二维码，可打开 <b>WeSchedule 体验版</b>，亲手走一遍"复制群消息 → 解析 → 确认保存 → 到点提醒"的完整流程。</p>
-          <p>体验版仅供体验成员使用，需在小程序后台添加后扫码；非正式上线版本。二维码有效期以图中标注为准，过期后本页会更新。</p>
+          <h3>微信扫码打开</h3>
+          <p>用微信扫描图中的小程序码，打开 <b>WeSchedule</b>，走一遍"复制群消息 → 解析 → 确认保存 → 到点提醒"的完整流程。</p>
+          <p>已发布版本，微信扫码即可打开，不需要添加体验成员。</p>
         </div>
       </div>
     </div>

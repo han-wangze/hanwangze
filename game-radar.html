@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Game Radar｜中美日韩 App Store 免费游戏榜追踪 · 韩王泽</title>
-<meta name="description" content="Game Radar：每 12 小时抓取中美日韩 App Store 免费游戏榜 Top 100，把首次进榜产品存成 SQLite 台账，产出当日榜、前一榜日、周报三页静态站。截至 2026-11-09 连续 18 个榜日、7,200 条榜位、缺日 0；分析口径写成 7 个可复算的 SQL 查询。" />
+<meta name="description" content="Game Radar：每 12 小时抓取中美日韩 App Store 免费游戏榜 Top 100，把首次进榜产品存成 SQLite 台账，产出当日榜、前一榜日、周报三页静态站。截至 2026-12-06 累计 44 个榜日、17,500 条榜位；分析口径写成 7 个可复算的 SQL 查询。" />
 <meta name="author" content="韩王泽" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon.ico" sizes="32x32" />
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="韩王泽 · 个人主页" />
 <meta property="og:locale" content="zh_CN" />
 <meta property="og:title" content="Game Radar｜中美日韩 App Store 免费游戏榜追踪" />
-<meta property="og:description" content="每 12 小时抓四国免费榜 Top100，存成 SQLite 台账并产出三页静态站。截至 2026-11-09 连续 18 个榜日、7,200 条榜位、缺日 0，附首次进榜与留榜的口径 SQL。" />
+<meta property="og:description" content="每 12 小时抓四国免费榜 Top100，存成 SQLite 台账并产出三页静态站。截至 2026-12-06 累计 44 个榜日、17,500 条榜位，附首次进榜与留榜的口径 SQL。" />
 <meta property="og:url" content="https://han-wangze.github.io/hanwangze/game-radar.html" />
 <meta property="og:image" content="https://han-wangze.github.io/hanwangze/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Game Radar 免费游戏榜追踪 · 项目详情" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Game Radar｜中美日韩 App Store 免费游戏榜追踪" />
-<meta name="twitter:description" content="每 12 小时抓四国免费榜 Top100 存成 SQLite 台账，产出三页静态站；截至 2026-11-09 连续 18 个榜日、7,200 条榜位、缺日 0，附口径 SQL。" />
+<meta name="twitter:description" content="每 12 小时抓四国免费榜 Top100 存成 SQLite 台账，产出三页静态站；截至 2026-12-06 累计 44 个榜日、17,500 条榜位，附口径 SQL。" />
 <meta name="twitter:image" content="https://han-wangze.github.io/hanwangze/og.png" />
 <style>
   :root{
@@ -181,11 +181,11 @@
   <div class="wrap">
     <h1>Game Radar｜中美日韩 App Store 免费游戏榜追踪</h1>
     <p class="sub">每 12 小时抓一次美国、中国、日本、韩国的免费游戏榜 Top 100，把「第一次进榜」的产品存成可回看的台账，产出三页静态站和一份可逐条复算的分析。在线版是最近一次本地构建的快照，不是实时榜单。</p>
-    <p class="role">数据面板 <span>截至 2026-11-09，连续 18 个榜日、缺日 0</span></p>
+    <p class="role">数据面板 <span>截至 2026-12-06，累计 44 个榜日、17,500 条榜位</span></p>
     <div class="badges">
       <span class="badge"><b>可运行</b></span>
-      <span class="badge"><b>18 个榜日</b> · 7,200 条榜位</span>
-      <span class="badge"><b>缺日 0</b></span>
+      <span class="badge"><b>44 个榜日</b> · 17,500 条榜位</span>
+      <span class="badge"><b>774 个在榜产品</b></span>
       <span class="badge"><b>纯标准库</b></span>
       <span class="badge"><b>Python 3.10+</b></span>
       <span class="badge"><b>SQL · 7 个分析查询</b></span>
@@ -259,7 +259,7 @@
         <tbody>
           <tr><td><b>来源</b></td><td>Apple RSS <code>topfreeapplications</code>（<code>genre=6014</code> 为 Games 顶级类）+ <code>lookup</code> 详情</td></tr>
           <tr><td><b>范围</b></td><td>四国 × 免费游戏榜 Top100 × 每 12 小时一次</td></tr>
-          <tr><td><b>面板</b></td><td>截至 2026-11-09，连续 18 个榜日（10-23→11-09），7,200 条榜位、缺日 0；窗口内 514 个产品、672 条「产品 × 店面」</td></tr>
+          <tr><td><b>面板</b></td><td>截至 2026-12-06，累计 44 个榜日、17,500 条榜位；窗口内 774 个在榜产品，产品库累计 800 个</td></tr>
           <tr><td><b>存储</b></td><td><code>fact_rank</code> 榜位、<code>fact_metric</code> 评分快照、<code>dim_app</code> / <code>dim_app_country</code> 产品与店面、<code>fact_tag</code> 标签、<code>job_log</code> 抓取记录</td></tr>
         </tbody>
       </table>
@@ -300,11 +300,11 @@
       <h2>结果</h2>
     </div>
     <div class="grid3">
-      <div class="card stat"><div class="n">272</div><div class="l">条首次进榜事件（18 榜日累计）</div></div>
-      <div class="card stat"><div class="n">235</div><div class="l">款去重产品</div></div>
-      <div class="card stat"><div class="n">78</div><div class="l">款最近一个完整自然周（11-02→11-08）</div></div>
+      <div class="card stat"><div class="n">589</div><div class="l">条首次进榜事件（44 榜日累计）</div></div>
+      <div class="card stat"><div class="n">503</div><div class="l">款去重产品</div></div>
+      <div class="card stat"><div class="n">78</div><div class="l">款 11-02→11-08 完整自然周</div></div>
     </div>
-    <p class="note">数字卡为台账累计（截至 2026-11-09）；下表是 14 天窗口（10-23→11-05，5,600 条榜位、479 个在榜产品），两个窗口不混算。</p>
+    <p class="note">数字卡为台账累计（截至 2026-12-06）；下表是 14 天窗口（10-23→11-05，5,600 条榜位、479 个在榜产品），两个窗口不混算。</p>
     <div class="tbl-wrap" style="margin-top:16px">
       <table class="tbl">
         <thead><tr><th style="width:18%">结论</th><th>数字</th></tr></thead>
@@ -315,7 +315,7 @@
         </tbody>
       </table>
     </div>
-    <p class="note">台账累计（截至 11-09）：18 个榜日累计 272 条首次进榜事件、235 款去重产品；最近一个完整自然周（11-02→11-08）78 款，其中新上架 22 款、进榜前 30 位 14 款。以上是台账能支持的观察，不从名次反推下载量或收入。</p>
+    <p class="note">台账累计（截至 12-06）：44 个榜日累计 589 条首次进榜事件、503 款去重产品；报告窗口内完整自然周（11-02→11-08）78 款，其中新上架 22 款、进榜前 30 位 14 款。以上是台账能支持的观察，不从名次反推下载量或收入。</p>
   </div>
 </section>
 
